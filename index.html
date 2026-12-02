@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pramodkumar Shivanna</title>
+<meta name="description" content="Pramodkumar Shivanna, M.Sc. Applied Data Science and AI student in Mannheim. Computer vision and LLM projects built end to end.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1012);--ink:light-dark(#111111,#ededed);--soft:light-dark(#333333,#cfcfcf);--mute:light-dark(#666666,#9a9a9a);--faint:light-dark(#8f8f8f,#7a7a7a);--hover:light-dark(#f5f5f5,#18191c);--line:light-dark(#ececec,#24262a);--ok:light-dark(#17733b,#4ade80);--okbg:light-dark(#eef7f1,#14241a)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.w{max-width:1160px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));display:grid;gap:56px}
+@media(min-width:960px){.w{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:80px}}
+.side{padding-top:64px}
+@media(min-width:960px){.side{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;padding-block:88px 64px}}
+.status{display:inline-flex;align-self:flex-start;align-items:center;gap:8px;font-size:13px;background:var(--okbg);color:var(--ok);padding:5px 12px;border-radius:999px;margin-bottom:20px}
+.status::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ok)}
+h1{font-size:clamp(30px,3.4vw,38px);letter-spacing:-.03em;line-height:1.1;margin:0 0 8px;font-weight:700}
+.role{font-size:17px;margin:0 0 16px;color:var(--soft)}
+.bio{color:var(--mute);max-width:28em;margin:0 0 32px}
+.nav{display:none}
+@media(min-width:960px){.nav{display:block}}
+.nav a{display:flex;align-items:center;gap:12px;color:var(--faint);text-decoration:none;font-size:13px;font-weight:600;padding:6px 0;width:max-content}
+.nav a::before{content:"";width:20px;height:1px;background:currentColor;transition:width .2s}
+.nav a:hover,.nav a.on{color:var(--ink)}
+.nav a.on::before{width:44px}
+.soc{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;margin-top:auto;padding-top:28px}
+.soc a{text-decoration:none;font-weight:500}
+.soc a:hover{text-decoration:underline}
+main{padding-block:0 64px}
+@media(min-width:960px){main{padding-block:88px 96px}}
+section{scroll-margin-top:24px;margin-bottom:72px}
+h2{font-size:13px;font-weight:600;color:var(--ink);margin:0 0 16px}
+@media(min-width:960px){h2{display:none}}
+.about p{color:var(--mute);margin:0 0 14px;max-width:40em}
+.about b{color:var(--ink);font-weight:500}
+.pj{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;padding:20px;border-radius:10px;margin-inline:-20px;transition:background .15s}
+.pj:hover{background:var(--hover)}
+.pj h3{font-size:16px;font-weight:600;margin:0;line-height:1.35}
+.pj .r{font-size:13px;color:var(--faint);white-space:nowrap;text-align:right;padding-top:1px}
+.pj .r b{color:var(--ink);font-size:15px;font-weight:700}
+.pj .c{grid-column:1/-1;font-size:13px;color:var(--faint);margin:0}
+.pj .s{grid-column:1/-1;margin:6px 0 0;color:var(--mute)}
+.pj ul{grid-column:1/-1;margin:6px 0 0;padding-left:1.1em;color:var(--mute);font-size:14px}
+.pj li{margin-bottom:3px}
+.pj .k{grid-column:1/-1;font-size:13px;color:var(--faint);margin:8px 0 0}
+.pj .l{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:8px;font-size:14px;font-weight:600}
+.pj .l a{text-decoration:none}
+.pj .l a:hover{text-decoration:underline}
+@media(max-width:700px){.pj{margin-inline:0;padding-inline:0}}
+@media(max-width:520px){.pj{grid-template-columns:1fr}.pj .r{text-align:left;order:-1}}
+.more{font-size:13px;color:var(--faint);margin:28px 0 4px;font-weight:600}
+.kv{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:4px 20px;padding-block:12px;border-bottom:1px solid var(--line)}
+.kv b{font-weight:600;font-size:14px}
+.kv span{color:var(--mute);font-size:14px}
+.kv time{font-size:13px;color:var(--faint);white-space:nowrap}
+.kv div b{display:block}
+@media(max-width:520px){.kv{grid-template-columns:1fr}}
+.sub{font-size:13px;color:var(--faint);font-weight:600;margin:32px 0 4px}
+.contact p{color:var(--mute);margin:0 0 16px;max-width:36em}
+.mail{display:inline-block;font-size:clamp(19px,2.4vw,24px);font-weight:600;color:var(--ink)!important;text-decoration:none;border-bottom:1.5px solid var(--ink);overflow-wrap:anywhere}
+footer{font-size:13px;color:var(--faint);padding-top:24px;border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.nav a::before,.pj{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="w">
+  <aside class="side">
+    <div class="status">Open to Werkstudent, internship and thesis roles</div>
+    <h1>Pramodkumar Shivanna</h1>
+    <p class="role">AI master's student, SRH University Heidelberg</p>
+    <p class="bio">I build computer vision and LLM systems end to end, from data and training to a working app, and I test what I build. Based in Mannheim, open to relocation across Germany.</p>
+    <nav class="nav" id="nav"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#background">Background</a><a href="#contact">Contact</a></nav>
+    <div class="soc"><a href="CV_Pramodkumar_Shivanna.pdf">CV (PDF) ↗</a><a href="https://github.com/pramod05edu-afk">GitHub ↗</a><a href="https://www.linkedin.com/in/pramodkumar-shivanna">LinkedIn ↗</a><a href="mailto:pramod051001@gmail.com">Email ↗</a></div>
+  </aside>
+
+  <main>
+    <section id="about" class="about">
+      <h2>About</h2>
+      <p>I'm studying for an <b>M.Sc. in Applied Data Science and Artificial Intelligence</b> at SRH University Heidelberg (2025 to 2027). My projects cover <b>computer vision</b> (detection, segmentation, satellite imagery) and <b>LLM agents</b> (RAG, multi-agent systems, prompt-injection defence).</p>
+      <p>I care about results I can measure and defend: held-out test sets, user studies, fairness checks, and reporting honest numbers even when fixing a flaw lowers the score.</p>
+      <p>My first degree is in electronics and communication engineering. I'm looking for a <b>Werkstudent role, an internship or a master's thesis</b> placement.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div id="feat"></div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div id="skl"></div>
+      <p class="sub">Languages</p>
+      <div id="lng"></div>
+    </section>
+
+    <section id="background">
+      <h2>Background</h2>
+      <div id="tl"></div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>The best way to reach me is by email, or send me a message on LinkedIn.</p>
+      <a class="mail" href="mailto:pramod051001@gmail.com">pramod051001@gmail.com</a>
+    </section>
+
+    <footer>© 2026 Pramodkumar Shivanna · Mannheim, Germany</footer>
+  </main>
+</div>
+
+<script>
+{
+const P=[
+ {t:"AI-Assisted Image Annotation Platform",c:"Computer vision · Solo project",r:["−80%","labelling time"],s:"Web app where detection models pre-label images, the annotator corrects them, and the result exports as a COCO or YOLO dataset.",b:["Fine-tuned YOLO11n on the Safety Helmet Detection dataset (helmet / no helmet, 3,800 training images) to mAP50 0.945 on 600 held-out test images; 58 ms per image on a laptop CPU via OpenVINO","User study on 60 images: labelling time fell from 29.7 s to 5.8 s per image (p < 0.0001); label F1 rose from 0.70 to 0.93","Open-vocabulary YOLOE pre-labels any label name without training (mAP50 0.52 on 80 everyday classes); a detector-guided smart click turns one click into a box (IoU 0.77 vs 0.47 for click-based MobileSAM)","138 automated backend tests and CI on GitHub Actions (linting, types, tests, Docker build); the whole platform starts with one command"],k:"PyTorch · YOLO11/YOLOE · MobileSAM · OpenVINO · FastAPI · PostgreSQL · React · TypeScript · Docker",l:[["Demo video","annotation-demo.mp4"],["Code","https://github.com/pramod05edu-afk/AI-annotation-tool"],["Model and dataset","https://github.com/pramod05edu-afk/AI-annotation-tool/releases"]]},
+ {t:"Compliance Sentinel",c:"Responsible AI · Team of 2",r:["91%","recall"],s:"Agent that screens project proposals against six policy categories, with a human approval step, implementing human oversight under EU AI Act Article 14.",b:["Found that our test set had leaked into development: recall fell from a reported 100% to 91% on a rebuilt test set","Added and tested prompt-injection defences; 35 pytest tests with 100% coverage of core modules","Measured disparate impact (four-fifths ratio) of 0.501 against a 0.80 threshold, traced it to two over-broad keyword rules and documented it"],k:"Python · scikit-learn · sentence-transformers · Anthropic and Groq APIs · pytest · Streamlit",l:[["Live demo","https://compliance-sentinel-demo.streamlit.app/"],["Code","https://github.com/pramod05edu-afk/compliance-sentinel"]]},
+ {t:"Land-Cover Segmentation from Sentinel-1 Radar",c:"Remote sensing · Solo project",r:["0.36","mIoU · 8 groups"],s:"Segments land cover from radar images alone, with no optical bands, and maps monthly change for any location.",b:["15-class U-Net (ResNet-34) on radar alone: 41.2% overall accuracy and mIoU 0.25; at 8 land-cover groups, 58% accuracy and mIoU 0.36","Compared with a DeepLabV3+ baseline on the same encoder: mIoU 0.25 vs 0.23 (one run each, so the gap is within noise)","Data pipeline from SEN12MS (102 scenes, scene-disjoint splits) and Google Earth Engine for live monthly composites; tiled inference with overlapping windows","Checked against ESA WorldCover for Munich: 58% pixel agreement, strong on urban areas, misses forest, a known limit of radar-only input"],k:"Python · PyTorch · Google Earth Engine · Gradio · GitHub Pages",l:[["Live demo","https://pramod05edu-afk.github.io/sentinel1-lulc/webui/"],["Code","https://github.com/pramod05edu-afk/sentinel1-lulc"]]},
+ {t:"Multimodal Trio: text, image and audio from one prompt",c:"Multi-agent GenAI · Team of 5",r:["500","prompts evaluated"],s:"LangGraph multi-agent system that turns one prompt into text, an image and a narration, scored by a five-layer coherence evaluation. Written up as an IEEE-format paper.",b:["My part: the image evaluation layer. OpenCLIP prompt–image alignment plus an aesthetic score (regression on CLIP embeddings) decides whether each image is accepted or regenerated"],k:"Python · LangGraph · Cloudflare Workers AI · OpenCLIP · ImageBind · Whisper · BERTScore · Gradio",l:[["Team repository","https://github.com/Nihalpujari/Collaborative-Project"]]},
+ {t:"Strategy Assistant with RAG",c:"LLMs and RAG · Solo project",r:["131","source documents"],s:"Agent that writes strategy recommendations for a listed company from public sources and checks its answer against them.",b:["Collected 131 documents from six public sources, removed duplicates by hash, embedded them with all-MiniLM-L6-v2 and indexed them in ChromaDB","Agent loop: plan, retrieve, analyse, recommend, then validate the answer against the sources"],k:"Python · ChromaDB · sentence-transformers · LLM APIs · Streamlit",l:[["Live demo","https://ai-ceo-agent.streamlit.app/"],["Code","https://github.com/pramod05edu-afk/ai-ceo-agent"]]}
+];
+const S=[["Programming","Python (pandas, NumPy, scikit-learn, PyTorch), SQL, TypeScript and React"],["Deep learning and CV","Object detection (YOLO11, YOLOE), segmentation (U-Net, DeepLabV3+, MobileSAM), OpenVINO"],["LLMs and agents","LangGraph, RAG, ChromaDB, sentence-transformers, OpenCLIP, prompt-injection defence"],["Machine learning","Regression, classification, K-Means, PCA, Random Forest, cross-validation"],["Data engineering","ETL, web scraping (BeautifulSoup, Selenium, Playwright), Hadoop/HDFS, Hive, MySQL, PostgreSQL"],["Analytics and BI","Tableau Prep, SAS Visual Analytics, Excel"],["Tools","Git and GitHub, GitHub Actions, Docker, FastAPI, Streamlit, Gradio, Jupyter, pytest"]];
+const L=[["English","Fluent, full professional proficiency"],["German","A1 (actively learning)"],["Kannada","Native"],["Hindi, Telugu","Proficient"]];
+const T=[["10/2025 – present (expected 10/2027)","M.Sc. Applied Data Science and Artificial Intelligence","SRH University Heidelberg. Deep Learning, AI Vision, NLP, Statistics and ML, Data Engineering, Responsible AI"],["01/2023 – 05/2025","Full-time preparation for India's national civil services examination (UPSC)","Bengaluru. Optional subject Sociology; sat the preliminary exam in 2024 and 2025"],["08/2022 – 01/2023","Customer Support Executive, Deduce Technologies","Bengaluru. 40 to 50 calls and emails a day in four languages; cases tracked in Kapture CRM and Excel"],["08/2018 – 07/2022","B.E. Electronics and Communication Engineering","Sai Vidya Institute of Technology (VTU), Bengaluru. CGPA 7.31/10, First Class; final-year project awarded the top grade (S, 90% or above)"]];
+const e=x=>String(x).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const row=p=>`<article class="pj"><h3>${e(p.t)}</h3><div class="r"><b>${e(p.r[0])}</b> ${e(p.r[1])}</div><p class="c">${e(p.c)}</p><p class="s">${e(p.s)}</p><ul>${p.b.map(x=>`<li>${e(x)}</li>`).join("")}</ul><p class="k">${e(p.k)}</p>${p.l.length?`<div class="l">${p.l.map(([n,u])=>`<a href="${e(u)}">${e(n)} ↗</a>`).join("")}</div>`:""}</article>`;
+const kv=([a,b])=>`<div class="kv"><b>${e(a)}</b><span>${e(b)}</span></div>`;
+document.getElementById("feat").innerHTML=P.map(row).join("");
+document.getElementById("skl").innerHTML=S.map(kv).join("");
+document.getElementById("lng").innerHTML=L.map(kv).join("");
+document.getElementById("tl").innerHTML=T.map(([d,a,b])=>`<div class="kv"><time>${e(d)}</time><div><b>${e(a)}</b><span>${e(b)}</span></div></div>`).join("");
+const links=[...document.querySelectorAll("#nav a")];
+const io=new IntersectionObserver(es=>{es.forEach(x=>{if(x.isIntersecting){links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+x.target.id))}})},{rootMargin:"-30% 0px -60% 0px"});
+document.querySelectorAll("main section").forEach(s=>io.observe(s));
+links[0].classList.add("on");
+}
+</script>
+</body>
+</html>
