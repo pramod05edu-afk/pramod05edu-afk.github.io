@@ -190,7 +190,7 @@ const io=new IntersectionObserver(es=>{es.forEach(x=>{if(x.isIntersecting){links
 document.querySelectorAll("main section").forEach(s=>io.observe(s));
 links[0].classList.add("on");
 
-const CHAT_URL="__CHAT_URL__";
+const CHAT_URL="https://ask-pramod.pramod05edu.workers.dev/";
 const cb=document.getElementById("cb"),cbO=document.getElementById("cbOpen"),cbLog=document.getElementById("cbLog"),cbIn=document.getElementById("cbIn"),cbSend=document.getElementById("cbSend"),cbSug=document.getElementById("cbSug");
 if(CHAT_URL.startsWith("__"))cbO.hidden=true;
 const hist=[];
